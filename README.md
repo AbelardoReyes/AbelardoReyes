@@ -1,49 +1,32 @@
 
 <div align="center">
-
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:164E63&height=220&section=header&text=Abelardo%20Reyes&fontSize=48&fontColor=F1F5F9&fontAlignY=38&desc=Full%20Stack%20%26%20Desktop%20Developer&descAlignY=60&descSize=17" />
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=38BDF8&center=true&vCenter=true&width=500&lines=Software+Engineer;Full+Stack+Developer;Desktop+Application+Developer;Building+software+with+purpose." />
-
+  <img
+    src="./banner.png"
+    width="100%"
+    alt="Abelardo García Reyes | Full Stack"
+  />
 </div>
 
-## 01 / About me
+## About me
 
-Software engineer focused on building functional,
-maintainable and scalable applications.
+Software engineer focused on building functional, maintainable
+and scalable applications.
 
-Passionate about software architecture, application
-development and solving real-world problems through
-technology.
+Passionate about software architecture, application development
+and solving real-world problems through technology.
 
 ```javascript
 const developer = {
-  name: "Abelardo Reyes",
+  name: "Abelardo García Reyes",
   location: "Mexico",
   role: "Software Engineer",
-
-  focus: [
-    "Full Stack Development",
-    "Desktop Applications",
-    "Software Architecture"
-  ],
-
-  currentlyLearning: [
-    "Rust",
-    "Object-Oriented Programming",
-    "Design Patterns"
-  ],
-
-  interests: [
-    "Programming",
-    "Music",
-    "Reading",
-    "Design"
-  ]
+  focus: ["Full Stack", "Desktop Applications", "Software Architecture"],
+  learning: ["Rust", "OOP", "Design Patterns"],
+  interests: ["Programming", "Music", "Reading", "Design"]
 };
 ```
 
-## 02 / Technology stack
+## Technology stack
 
 ### Frontend
 
@@ -61,7 +44,7 @@ const developer = {
 
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,pnpm,postman)](https://skillicons.dev)
 
-## 03 / Featured projects
+## Featured projects
 
 ### [Proyect Lyrics](https://github.com/AbelardoReyes/Proyect-Lyrics)
 
@@ -77,7 +60,7 @@ operations, quotations and production workflows.
 
 **Technologies:** React, Laravel and MySQL.
 
-## 04 / Development focus
+## Development focus
 
 - Software architecture and design patterns.
 - Full stack application development.
@@ -85,15 +68,15 @@ operations, quotations and production workflows.
 - Clean and maintainable code.
 - Continuous learning and improvement.
 
-## 05 / GitHub activity
+## GitHub activity
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbelardoReyes&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" />
-
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbelardoReyes&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
-
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbelardoReyes&bg_color=0D1117&color=94A3B8&line=38BDF8&point=F1F5F9&area=true&hide_border=true" />
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=AbelardoReyes&bg_color=0D1117&color=94A3B8&line=38BDF8&point=F1F5F9&area=true&hide_border=true&radius=8"
+    alt="GitHub contribution graph"
+  />
 
 </div>
 
@@ -102,13 +85,15 @@ operations, quotations and production workflows.
 <div align="center">
 
   <a href="https://github.com/AbelardoReyes">
-    <img src="https://img.shields.io/badge/GitHub-AbelardoReyes-161B22?style=for-the-badge&logo=github&logoColor=white" />
+    <img
+      src="https://img.shields.io/badge/GitHub-AbelardoReyes-161B22?style=for-the-badge&logo=github&logoColor=white"
+      alt="GitHub Profile"
+    />
   </a>
 
   <br />
+  <br />
 
   <sub>Building software with purpose.</sub>
-
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:164E63&height=100&section=footer" />
 
 </div>
