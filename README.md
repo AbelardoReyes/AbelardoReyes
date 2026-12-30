@@ -7,75 +7,118 @@
   />
 </div>
 
-## About me
+## Sobre mí
 
-Software engineer focused on building functional, maintainable
-and scalable applications.
+Ingeniero en Desarrollo y Gestión de Software, enfocado en el
+desarrollo de aplicaciones Full Stack y la construcción de
+soluciones tecnológicas para necesidades reales.
 
-Passionate about software architecture, application development
-and solving real-world problems through technology.
+Interesado en la arquitectura de software, el diseño de bases
+de datos y la implementación de soluciones funcionales,
+escalables y mantenibles.
 
 ```javascript
-const developer = {
-  name: "Abelardo García Reyes",
-  location: "Mexico",
-  role: "Software Engineer",
-  focus: ["Full Stack", "Desktop Applications", "Software Architecture"],
-  learning: ["Rust", "OOP", "Design Patterns"],
-  interests: ["Programming", "Music", "Reading", "Design"]
+const desarrollador = {
+  nombre: "Abelardo García Reyes",
+  ubicacion: "México",
+  profesion: "Ingeniero en Desarrollo y Gestión de Software",
+  especialidad: "Desarrollo Full Stack",
+  intereses: ["Programación", "Música", "Lectura", "Dibujo"],
+  explorando: ["Rust", "Tauri", "Desarrollo de escritorio"]
 };
 ```
 
-## Technology stack
+## Tecnologías y herramientas
 
-### Frontend
+### Lenguajes de programación
 
-[![Frontend](https://skillicons.dev/icons?i=js,react,tailwind,vite,html,css)](https://skillicons.dev)
+[![Lenguajes](https://skillicons.dev/icons?i=js,php,cs)](https://skillicons.dev)
 
-### Backend & Database
+### Desarrollo Frontend
 
-[![Backend](https://skillicons.dev/icons?i=php,laravel,mysql)](https://skillicons.dev)
+[![Frontend](https://skillicons.dev/icons?i=react,html,css,tailwind,vite)](https://skillicons.dev)
 
-### Desktop Development
+- Heroicons
+- Desarrollo de interfaces responsivas
+- Componentes reutilizables
 
-[![Desktop](https://skillicons.dev/icons?i=rust,tauri)](https://skillicons.dev)
+### Desarrollo Backend
 
-### Development Tools
+[![Backend](https://skillicons.dev/icons?i=php,laravel)](https://skillicons.dev)
 
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,pnpm,postman)](https://skillicons.dev)
+- Desarrollo de APIs REST
+- Arquitectura modular
+- Lógica de negocio
 
-## Featured projects
+### Bases de datos
 
-### [Proyect Lyrics](https://github.com/AbelardoReyes/Proyect-Lyrics)
+[![Bases de datos](https://skillicons.dev/icons?i=mysql,postgres)](https://skillicons.dev)
 
-Desktop application designed for music lyrics management
-and live presentations.
+- Diseño y modelado de bases de datos
+- Bases de datos relacionales
+- Consultas SQL
 
-**Technologies:** React, JavaScript, Rust and Tauri.
+### Herramientas de desarrollo
 
-### Business Management System
+[![Herramientas](https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman)](https://skillicons.dev)
 
-Modular enterprise software designed to manage business
-operations, quotations and production workflows.
+![Bruno](https://img.shields.io/badge/Bruno-API_Client-161B22?style=flat-square&logo=bruno&logoColor=F4AA41)
 
-**Technologies:** React, Laravel and MySQL.
+### Tecnologías en exploración
 
-## Development focus
+[![Explorando](https://skillicons.dev/icons?i=rust,tauri)](https://skillicons.dev)
 
-- Software architecture and design patterns.
-- Full stack application development.
-- Desktop application development.
-- Clean and maintainable code.
-- Continuous learning and improvement.
+Actualmente explorando el desarrollo de aplicaciones de
+escritorio mediante tecnologías web y herramientas nativas.
 
-## GitHub activity
+## Ingeniería de software
+
+| Área | Conocimientos |
+| :--- | :--- |
+| Arquitectura | Arquitectura modular y organización de proyectos |
+| Diseño de software | Patrones de diseño y separación de responsabilidades |
+| Programación | Programación orientada a objetos |
+| Bases de datos | Diseño y modelado relacional |
+| Scaffolding | Estructuración e inicialización de proyectos |
+| Integración | Desarrollo y consumo de APIs REST |
+| Control de versiones | Git y GitHub |
+
+## Proyectos personales
+
+### IMQV Studio
+
+![Estado](https://img.shields.io/badge/Estado-En_desarrollo-38BDF8?style=flat-square)
+![Repositorio](https://img.shields.io/badge/Repositorio-Privado-64748B?style=flat-square)
+![Plataforma](https://img.shields.io/badge/Plataforma-Escritorio-161B22?style=flat-square)
+
+Aplicación de escritorio orientada a la gestión y proyección
+de letras musicales durante presentaciones en vivo.
+
+Desarrollada como una solución tecnológica para facilitar
+la organización y presentación de contenido musical.
+
+**Tecnologías utilizadas:**
+
+[![IMQV Studio](https://skillicons.dev/icons?i=react,js,tailwind,vite,tauri,rust)](https://skillicons.dev)
+
+## Enfoque profesional
+
+- Desarrollo de soluciones Full Stack.
+- Arquitectura y organización de software.
+- Diseño de bases de datos.
+- Desarrollo de aplicaciones empresariales.
+- Construcción de interfaces funcionales.
+- Mejora continua de fundamentos de programación.
+- Exploración de nuevas tecnologías.
+
+## Actividad en GitHub
 
 <div align="center">
 
   <img
     width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=AbelardoReyes&bg_color=0D1117&color=94A3B8&line=38BDF8&point=F1F5F9&area=true&hide_border=true&radius=8"
-    alt="GitHub contribution graph"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=AbelardoReyes&bg_color=0D1117&color=94A3B8&line=38BDF8&point=F1F5F9&area=true&hide_border=true&radius=8&custom_title=Actividad%20en%20GitHub"
+    alt="Gráfico de contribuciones en GitHub"
   />
 
 </div>
@@ -83,17 +126,5 @@ operations, quotations and production workflows.
 ---
 
 <div align="center">
-
-  <a href="https://github.com/AbelardoReyes">
-    <img
-      src="https://img.shields.io/badge/GitHub-AbelardoReyes-161B22?style=for-the-badge&logo=github&logoColor=white"
-      alt="GitHub Profile"
-    />
-  </a>
-
-  <br />
-  <br />
-
-  <sub>Building software with purpose.</sub>
-
+  <sub>Construyendo software con propósito.</sub>
 </div>
